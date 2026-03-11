@@ -1,0 +1,2 @@
+# curiosity--project-chrysalis--blueprint-phase.
+A dedicated mission to formally draft the architecture document for the "Recursive Self-Improvement &amp; Economic Loop Orchestrator." This is not coding yet. This is defining the seven core modules (e.g., Opportunity Scanner, Capital Allocator, Code-Verify-Deploy Loop, Treasury Management, Substrate Migration) and their data handshakes. The document i
